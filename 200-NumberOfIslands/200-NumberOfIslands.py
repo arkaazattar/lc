@@ -7,6 +7,7 @@ class Solution:
         def bfs(row, col):
             q = collections.deque()
             q.append((row, col))
+            grid[row][col] = "0"
             while q:
                 row, col = q.popleft()
                 for dr, dc in directions:
