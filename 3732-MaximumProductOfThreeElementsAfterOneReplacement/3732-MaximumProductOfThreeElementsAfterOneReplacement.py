@@ -9,7 +9,5 @@ class Solution:
                 largest = num
             elif num > second_largest:
                 second_largest = num
-
-        product = largest * second_largest
         
         return largest * second_largest * 10**5
